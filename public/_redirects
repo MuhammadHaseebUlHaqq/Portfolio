@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects (same as vercel.json). Unmatched routes fall back to
+# index.html automatically because there is no top-level 404.html.
+/blogs        /blog        301
+/blogs/:slug  /blog/:slug  301
